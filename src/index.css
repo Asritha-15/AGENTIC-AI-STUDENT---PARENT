@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 214 32% 96%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 214 84% 46%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 173 58% 48%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 214 32% 90%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 45 100% 51%;
+    --accent-foreground: 222 47% 11%;
+
+    --success: 152 69% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 88%;
+    --input: 214 32% 88%;
+    --ring: 214 84% 46%;
+
+    --radius: 0.75rem;
+
+    --chart-1: 214 84% 46%;
+    --chart-2: 173 58% 48%;
+    --chart-3: 45 100% 51%;
+    --chart-4: 280 65% 55%;
+    --chart-5: 152 69% 45%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 15%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 15%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 214 84% 56%;
+    --primary-foreground: 222 47% 11%;
+
+    --secondary: 173 58% 55%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 45 100% 51%;
+    --accent-foreground: 222 47% 11%;
+
+    --success: 152 69% 50%;
+    --success-foreground: 222 47% 11%;
+
+    --warning: 38 92% 55%;
+    --warning-foreground: 222 47% 11%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 20%;
+    --input: 217 33% 20%;
+    --ring: 214 84% 56%;
+
+    --chart-1: 214 84% 56%;
+    --chart-2: 173 58% 55%;
+    --chart-3: 45 100% 51%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 152 69% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
